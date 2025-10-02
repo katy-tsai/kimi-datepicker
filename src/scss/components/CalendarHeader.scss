@@ -1,0 +1,14 @@
+@use '../core/variables.scss';
+
+/**
+ * CalendarHeader Component Styles
+ */
+
+.calendar-header {
+  &__title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--dp-spacing-xs);
+  }
+}

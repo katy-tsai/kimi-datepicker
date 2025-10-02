@@ -1,0 +1,68 @@
+/**
+ * Global CSS Variables and SCSS Variables
+ */
+
+:root {
+  /* Colors */
+  --dp-primary-color: #1890ff;
+  --dp-primary-hover: #40a9ff;
+  --dp-primary-active: #096dd9;
+
+  --dp-text-color: #333333;
+  --dp-text-secondary: #666666;
+  --dp-text-disabled: #cccccc;
+
+  --dp-bg-color: #ffffff;
+  --dp-bg-hover: #f5f5f5;
+  --dp-bg-disabled: #f0f0f0;
+
+  --dp-border-color: #d9d9d9;
+  --dp-border-hover: #40a9ff;
+  --dp-border-radius: 4px;
+
+  /* Spacing */
+  --dp-spacing-xs: 4px;
+  --dp-spacing-sm: 8px;
+  --dp-spacing-md: 12px;
+  --dp-spacing-lg: 16px;
+  --dp-spacing-xl: 24px;
+
+  /* Typography */
+  --dp-font-size-sm: 12px;
+  --dp-font-size-md: 14px;
+  --dp-font-size-lg: 16px;
+
+  /* Shadows */
+  --dp-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --dp-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+  /* Z-index */
+  --dp-z-backdrop: 1000;
+  --dp-z-popup: 1001;
+
+  /* Transitions */
+  --dp-transition-fast: 0.15s ease-in-out;
+  --dp-transition-normal: 0.3s ease-in-out;
+
+  /* Input Variables */
+  --input-padding-y: 8px;
+  --input-padding-x: 12px;
+  --input-border-width: 1px;
+  --input-border-color: #d9d9d9;
+  --input-border-color-hover: #40a9ff;
+  --input-border-color-focus: #1890ff;
+  --input-border-radius: 4px;
+  --input-font-size: 14px;
+  --input-line-height: 1.5;
+  --input-text-color: #333333;
+  --input-placeholder-color: #999999;
+  --input-bg-color: #ffffff;
+  --input-bg-disabled: #f0f0f0;
+  --input-focus-shadow-width: 2px;
+  --input-focus-shadow-color: rgba(24, 144, 255, 0.2);
+  --input-icon-color: #666666;
+  --clear-btn-bg-color: #d9d9d9;
+  --clear-btn-bg-color-hover: #bfbfbf;
+  --clear-btn-text-color: #ffffff;
+  --transition-duration: 0.2s;
+}

@@ -1,0 +1,40 @@
+@use '../core/variables.scss';
+
+/**
+ * DateCell Component Styles with Range Support
+ */
+
+.date-cell {
+  // Range-specific styles
+  &--in-range {
+    background-color: rgba(24, 144, 255, 0.1);
+    border-radius: 0;
+  }
+
+  &--range-start {
+    background-color: var(--dp-primary-color);
+    color: var(--dp-bg-color);
+    font-weight: 600;
+    border-radius: var(--dp-border-radius) 0 0 var(--dp-border-radius);
+
+    &:hover {
+      background-color: var(--dp-primary-hover);
+    }
+
+    // If it's both start and end
+    &.date-cell--range-end {
+      border-radius: var(--dp-border-radius);
+    }
+  }
+
+  &--range-end {
+    background-color: var(--dp-primary-color);
+    color: var(--dp-bg-color);
+    font-weight: 600;
+    border-radius: 0 var(--dp-border-radius) var(--dp-border-radius) 0;
+
+    &:hover {
+      background-color: var(--dp-primary-hover);
+    }
+  }
+}

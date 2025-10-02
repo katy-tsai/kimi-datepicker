@@ -1,0 +1,99 @@
+@use '../core/variables.scss';
+
+.input-box {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  cursor: pointer;
+
+  &--disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
+  &__field {
+    width: 100%;
+    padding: var(--input-padding-y) var(--input-padding-x);
+    padding-right: calc(var(--input-padding-x) * 3);
+    border: var(--input-border-width) solid var(--input-border-color);
+    border-radius: var(--input-border-radius);
+    font-size: var(--input-font-size);
+    font-family: inherit;
+    line-height: var(--input-line-height);
+    color: var(--input-text-color);
+    background-color: var(--input-bg-color);
+    transition: border-color var(--transition-duration);
+    outline: none;
+    cursor: inherit;
+    box-sizing: border-box;
+
+    &::placeholder {
+      color: var(--input-placeholder-color);
+    }
+
+    &:hover:not(:disabled) {
+      border-color: var(--input-border-color-hover);
+    }
+
+    &:focus {
+      border-color: var(--input-border-color-focus);
+      box-shadow: 0 0 0 var(--input-focus-shadow-width) var(--input-focus-shadow-color);
+    }
+
+    &:disabled {
+      cursor: not-allowed;
+      background-color: var(--input-bg-disabled);
+    }
+
+    &[readonly] {
+      cursor: pointer;
+    }
+  }
+
+  &__icons {
+    position: absolute;
+    right: var(--input-padding-x);
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    pointer-events: none;
+  }
+
+  &__clear-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--clear-btn-bg-color);
+    color: var(--clear-btn-text-color);
+    font-size: 12px;
+    line-height: 1;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: background-color var(--transition-duration);
+
+    &:hover {
+      background-color: var(--clear-btn-bg-color-hover);
+    }
+
+    &:focus {
+      outline: 2px solid var(--input-border-color-focus);
+      outline-offset: 2px;
+    }
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: var(--input-icon-color);
+    pointer-events: none;
+  }
+}

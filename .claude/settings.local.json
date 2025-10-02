@@ -1,0 +1,43 @@
+{
+    "permissions": {
+      "allow": [
+        "Zsh(grep:*)",
+        "Zsh(ls:*)",
+        "Zsh(source:*)",
+        "Zsh(find:*)",
+        "Zsh(mv:*)",
+        "Zsh(mkdir:*)",
+        "Zsh(tree:*)",
+        "Zsh(ruff:*)",
+        "Zsh(touch:*)",
+        "Zsh(chmod:*)",
+        "Zsh(cat:*)",
+        "Zsh(ruff check:*)",
+        "Zsh(pnpm:*)",
+        "Zsh(yarn:*)",
+        "Zsh(npm:*)",
+        "WebFetch(domain:*)",
+        "Zsh(gh issue view:*)",
+        "WebFetch(domain:docs.anthropic.com)",
+        "Bash(grep:*)",
+        "Bash(ls:*)",
+        "Bash(source:*)",
+        "Bash(find:*)",
+        "Bash(mv:*)",
+        "Bash(mkdir:*)",
+        "Bash(tree:*)",
+        "Bash(ruff:*)",
+        "Bash(touch:*)",
+        "Bash(chmod:*)",
+        "Bash(cat:*)",
+        "Bash(ruff check:*)",
+        "Bash(pnpm:*)",
+        "Bash(yarn:*)",
+        "Bash(npm:*)",
+        "Bash(gh issue view:*)",
+         "mcp__serena",
+          "mcp__archon"
+      ],
+      "deny": []
+    }
+  }

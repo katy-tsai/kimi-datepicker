@@ -1,0 +1,12 @@
+@use '../core/variables.scss';
+
+/**
+ * DateRangePicker Component Styles
+ */
+
+.datepicker--range {
+  // Inherit base datepicker styles
+  // Add range-specific overrides here if needed
+}
+
+// Range-specific styles for date cells will be in DateCell.scss

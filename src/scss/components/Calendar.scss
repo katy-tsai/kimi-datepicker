@@ -1,0 +1,159 @@
+/**
+ * Calendar Component Styles
+ */
+
+.calendar {
+  width: 100%;
+  user-select: none;
+}
+
+/* Calendar Header */
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--dp-spacing-md);
+
+  &__title {
+    flex: 1;
+    text-align: center;
+    font-size: var(--dp-font-size-md);
+    font-weight: 600;
+    color: var(--dp-text-color);
+  }
+
+  &__nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: none;
+    background: transparent;
+    color: var(--dp-text-secondary);
+    cursor: pointer;
+    border-radius: var(--dp-border-radius);
+    transition: all var(--dp-transition-fast);
+
+    &:hover {
+      background-color: var(--dp-bg-hover);
+      color: var(--dp-text-color);
+    }
+
+    &:active {
+      background-color: var(--dp-bg-disabled);
+    }
+  }
+
+  &__nav-icon {
+    font-size: 20px;
+    line-height: 1;
+  }
+}
+
+/* Calendar Grid */
+.calendar-grid {
+  &__weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0;
+    margin-bottom: var(--dp-spacing-sm);
+  }
+
+  &__weekday {
+    text-align: center;
+    font-size: var(--dp-font-size-sm);
+    font-weight: 600;
+    color: var(--dp-text-secondary);
+    padding: var(--dp-spacing-xs);
+  }
+
+  &__dates {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  &__week {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0;
+  }
+}
+
+/* Date Cell */
+.date-cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: var(--dp-text-color);
+  font-size: var(--dp-font-size-sm);
+  cursor: pointer;
+  border-radius: var(--dp-border-radius);
+  transition: all var(--dp-transition-fast);
+
+  &:hover:not(&--disabled) {
+    background-color: var(--dp-bg-hover);
+  }
+
+  &:focus {
+    outline: none;
+  }
+
+  /* Other month dates */
+  &--other-month {
+    color: var(--dp-text-disabled);
+    opacity: 0.5;
+
+    &:hover:not(.date-cell--disabled) {
+      opacity: 0.7;
+    }
+  }
+
+  /* Today */
+  &--today {
+    font-weight: 600;
+
+    &:not(.date-cell--selected):not(.date-cell--range-start):not(.date-cell--range-end) {
+      box-shadow: inset 0 0 0 1px var(--dp-primary-color);
+      color: var(--dp-primary-color);
+    }
+  }
+
+  /* Selected date */
+  &--selected {
+    background-color: var(--dp-primary-color);
+    color: #ffffff;
+    font-weight: 600;
+
+    &:hover {
+      background-color: var(--dp-primary-hover);
+    }
+
+    &:active {
+      background-color: var(--dp-primary-active);
+    }
+  }
+
+  /* Disabled date */
+  &--disabled {
+    color: var(--dp-text-disabled);
+    background-color: var(--dp-bg-disabled);
+    cursor: not-allowed;
+    opacity: 0.5;
+
+    &:hover {
+      background-color: var(--dp-bg-disabled);
+    }
+  }
+
+  &__day {
+    position: relative;
+    z-index: 1;
+  }
+}

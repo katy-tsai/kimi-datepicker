@@ -1,0 +1,43 @@
+@use '../core/variables.scss';
+
+/**
+ * Popup Component Styles
+ */
+
+/* Backdrop */
+.popup__backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: var(--dp-z-backdrop);
+  background: transparent;
+}
+
+/* Popup */
+.popup {
+  position: absolute;
+  top: calc(100% + var(--dp-spacing-xs));
+  left: 0;
+  z-index: var(--dp-z-popup);
+  background-color: var(--dp-bg-color);
+  border: 1px solid var(--dp-border-color);
+  border-radius: var(--dp-border-radius);
+  box-shadow: var(--dp-shadow-md);
+  padding: var(--dp-spacing-md);
+  min-width: 280px;
+  animation: fadeIn var(--dp-transition-fast);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
