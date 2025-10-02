@@ -27,23 +27,21 @@ export const useCalendar = ({
 }: UseCalendarProps) => {
   const calendarDates = useMemo(() => {
     const currentMonthDayjs = dayjs(currentMonth);
-    const year = currentMonthDayjs.year();
     const month = currentMonthDayjs.month();
 
     // Get first day of the month
     const firstDayOfMonth = currentMonthDayjs.startOf('month');
 
     // Get day of week for first day (0 = Sunday, 6 = Saturday)
-    let firstDayWeekday = firstDayOfMonth.day();
+    const firstDayWeekday = firstDayOfMonth.day();
 
     // Adjust for firstDayOfWeek preference
+    // Calculate dates to show from previous month
+    let daysFromPrevMonth: number = firstDayWeekday;
     if (firstDayOfWeek === 1) {
       // Monday as first day
-      firstDayWeekday = firstDayWeekday === 0 ? 6 : firstDayWeekday - 1;
+      daysFromPrevMonth = firstDayWeekday === 0 ? 6 : firstDayWeekday - 1;
     }
-
-    // Calculate dates to show from previous month
-    const daysFromPrevMonth = firstDayWeekday;
 
     // Build calendar grid
     const dates: CalendarDate[][] = [];

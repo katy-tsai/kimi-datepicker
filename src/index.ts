@@ -3,6 +3,9 @@
  * @packageDocumentation
  */
 
+// Import styles
+import './scss/styles.scss';
+
 export { default as DatePicker } from './components/DatePicker/DatePicker';
 export { default as DateRangePicker } from './components/DatePicker/DateRangePicker';
 
@@ -15,7 +18,7 @@ export type {
   CalendarMonth
 } from './types/datepicker.types';
 
-export type { Locale } from './locales/locale.types';
+export type { LocaleConfig, SupportedLocale } from './locales/locale.types';
 
 // Export locales
 export {
@@ -24,6 +27,3 @@ export {
   zhTW,
   jaJP
 } from './locales';
-
-// Export styles
-import './components/DatePicker/DatePicker.scss';

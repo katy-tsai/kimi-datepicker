@@ -17,19 +17,7 @@ A modern, fully-featured date picker component built with React, TypeScript, and
 ## Installation
 
 ```bash
-npm install
-```
-
-## Development
-
-```bash
-npm start
-```
-
-## Build
-
-```bash
-npm run build
+npm install kimi-datepicker
 ```
 
 ## Usage
@@ -38,7 +26,8 @@ npm run build
 
 ```tsx
 import { useState } from 'react';
-import { DatePicker } from './components/DatePicker';
+import { DatePicker } from 'kimi-datepicker';
+import 'kimi-datepicker/dist/style.css';
 
 function App() {
   const [selectedDate, setSelectedDate] = useState<Date | null>(null);
@@ -57,7 +46,8 @@ function App() {
 
 ```tsx
 import { useState } from 'react';
-import { DateRangePicker, DateRange } from './components/DatePicker';
+import { DateRangePicker, DateRange } from 'kimi-datepicker';
+import 'kimi-datepicker/dist/style.css';
 
 function App() {
   const [selectedRange, setSelectedRange] = useState<DateRange | null>(null);
@@ -70,6 +60,19 @@ function App() {
     />
   );
 }
+```
+
+## Development
+
+```bash
+npm install
+npm start
+```
+
+## Build
+
+```bash
+npm run build
 ```
 
 ## DatePicker Props
@@ -220,7 +223,8 @@ import dayjs from 'dayjs';
 ```tsx
 import { useState } from 'react';
 import dayjs from 'dayjs';
-import { DateRangePicker, DateRange } from './components/DatePicker';
+import { DateRangePicker, DateRange } from 'kimi-datepicker';
+import 'kimi-datepicker/dist/style.css';
 
 function BookingForm() {
   const [range, setRange] = useState<DateRange | null>(null);
