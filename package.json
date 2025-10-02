@@ -30,7 +30,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/kimi-datepicker.git"
+    "url": "https://github.com/katy-tsai/kimi-datepicker.git"
   },
   "scripts": {
     "start": "vite",
